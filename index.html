@@ -531,7 +531,7 @@ article{max-width:65rem;width:100%}.chapter[hidden]{display:none}.chapter>h2{mar
 <div class="model-card" id="ai-review-experiment"><h4>Experiment C: Increase checking capacity without weakening the gate</h4><p>Start with 40 drafts, 60% sound, and a checker that passes 95% of sound drafts. Move the review capacity and the false-pass rate independently.</p>
 <form id="ai-review-form"><div class="slider-grid two">
 <label for="ai-review-cap">Drafts checked <output id="ai-review-cap-label" for="ai-review-cap">10</output><input type="range" id="ai-review-cap" min="0" max="40" step="1" value="10"></label>
-<label for="ai-review-false">Bad drafts that pass <output id="ai-review-false-label" for="ai-review-false">5%</output><input type="range" id="ai-review-false" min="0" max="30" step="1" value="5"></label>
+<label for="ai-review-false">Bad drafts that pass <output id="ai-review-false-label" for="ai-review-false">5%</output><input type="range" id="ai-review-false" min="0" max="30" step=".25" value="5"></label>
 </div><div class="model-metrics"><div><small>Sound fixes passed</small><output id="ai-review-good">5.7</output></div><div><small>Bad drafts passed</small><output id="ai-review-bad">0.2</output></div><div><small>Drafts not checked</small><output id="ai-review-unchecked">30</output></div></div></form>
 <figure class="insight-chart ai-review-chart"><figcaption><span class="figure-label">Interactive figure</span><strong>Where the 40 drafts go</strong><span>Bar segments show expected counts. Unchecked is not the same as bad.</span></figcaption>
 <div class="ai-review-bar" aria-hidden="true"><i class="review-good"></i><i class="review-bad"></i><i class="review-rejected"></i><i class="review-unchecked"></i></div>
